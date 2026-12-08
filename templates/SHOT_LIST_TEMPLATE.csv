@@ -1,0 +1,4 @@
+part,shot,timecode,format,working_sentence,distance,lens_height,angle,movement,trigger,speed,start_frame,end_frame,light,axis_side
+1,01,00:00,9:16,"See the yard, feel dread, tree hidden in plain sight",wide,chest,straight,locked,,,Wide: yard house tree centre Agus at gate,Wide: yard house tree centre Agus at gate,Moon rim + one lit window,right
+1,02,00:12,9:16,"See Agus at the gate, understand he is alone",medium,eye,straight,locked,,,Medium: Agus at the gate,Medium: Agus at the gate,Moon key house darker,right
+1,03,00:31,9:16,"See the banana tree, understand it must not be cut",medium-wide,waist,low,push-in,"Narration says ""pohon pisang""",slow,Medium-wide: tree and Agus,Tree fills 60% of frame,Moon rim trunk in key,center
